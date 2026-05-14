@@ -1,5 +1,5 @@
 # Hi 👋, I'm Azman Hossain
-## Full-Stack Developer | eCommerce Specialist
+## Full-Stack Developer
 
 <div align="center">
   
